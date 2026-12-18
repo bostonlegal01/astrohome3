@@ -6,7 +6,8 @@ import { defineConfig, fontProviders } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://example.com',
+	site: "https://bostonlegal01.github.io",
+base: "/astrohome3",
 	integrations: [mdx(), sitemap()],
 	fonts: [
 		{
