@@ -6,4 +6,4 @@ heroImage: '../../assets/blog-placeholder-3.jpg'
 ---
 
 Greater Image.
-
+    

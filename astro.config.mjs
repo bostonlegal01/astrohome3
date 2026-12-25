@@ -7,7 +7,10 @@ import { defineConfig, fontProviders } from 'astro/config';
 // https://astro.build/config
 export default defineConfig({
 	site: "https://bostonlegal01.github.io",
-base: "/astrohome3",
+	//base: "/blog",
+	 base: process.env.NODE_ENV === "production"
+        ? "/astrohome3"
+        : "/",
 	integrations: [mdx(), sitemap()],
 	fonts: [
 		{

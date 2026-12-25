@@ -7,3 +7,4 @@ heroImage: '../../assets/blog-placeholder-4.jpg'
 
 
 Using standard image, i have a image.
+    
